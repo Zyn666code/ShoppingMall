@@ -1,0 +1,8 @@
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\routers\DynamicRouteLoader.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\config\JwtProperties.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\filters\AuthGlobalFilter.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\config\JwtConfig.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\util\JwtTool.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\config\AuthProperties.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\filters\MyGlobalFilter.java
+D:\code\hmall\hm-gateway\src\main\java\com\hmall\gateway\GatewayApplication.java

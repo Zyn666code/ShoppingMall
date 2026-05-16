@@ -1,0 +1,627 @@
+10:46:30:133  INFO 22112 --- [main] com.hmall.trade.TradeApplication         : The following 1 profile is active: "local"
+10:46:31:072  INFO 22112 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+10:46:31:074  INFO 22112 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+10:46:31:101  INFO 22112 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+10:46:31:295  INFO 22112 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=fb013207-c543-3eec-a97f-0d93b56b29c6
+10:46:31:349  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:351  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:351  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:392  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:396  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:397  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:397  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$599/0x000000080068a440] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:398  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:400  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:402  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:31:404  INFO 22112 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+10:46:31:449  INFO 22112 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+10:46:31:453  INFO 22112 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+10:46:31:508  INFO 22112 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+10:46:31:591  INFO 22112 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+10:46:32:097  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of eedba764-01ff-44b3-a11e-d875faf804a3
+10:46:32:098  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] RpcClient init label, labels = {module=naming, source=sdk}
+10:46:32:100  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:46:32:100  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:46:32:100  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:46:32:101  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:46:32:240  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899592131_192.168.150.1_50336
+10:46:32:240  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:46:32:240  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x0000000800411040
+10:46:32:240  INFO 22112 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Notify connected event to listeners.
+10:46:32:293 ERROR 22112 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:46:32:293  INFO 22112 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[trade-service] txServiceGroup[hmall]
+10:46:32:302  INFO 22112 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+10:46:32:302  INFO 22112 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+10:46:32:310  INFO 22112 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+10:46:32:310  INFO 22112 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[trade-service] txServiceGroup[hmall]
+10:46:32:310  INFO 22112 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+10:46:32:311  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:32:392  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:32:395  INFO 22112 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:46:32:657  INFO 22112 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8085 (http)
+10:46:32:668  INFO 22112 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+10:46:32:668  INFO 22112 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+10:46:32:813  INFO 22112 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Receive server push request, request = NotifySubscriberRequest, requestId = 1
+10:46:32:816  INFO 22112 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [eedba764-01ff-44b3-a11e-d875faf804a3] Ack server push request, request = NotifySubscriberRequest, requestId = 1
+10:46:32:839  INFO 22112 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+10:46:32:839  INFO 22112 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2686 ms
+10:46:33:048  INFO 22112 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+10:46:33:230  INFO 22112 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+10:46:33:672  INFO 22112 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+10:46:33:740 ERROR 22112 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:46:37:210  INFO 22112 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+10:46:37:385  INFO 22112 --- [main] i.s.s.a.GlobalTransactionScanner         : Bean[com.hmall.trade.service.impl.OrderServiceImpl$$EnhancerBySpringCGLIB$$ae5a6b0a] with name [orderServiceImpl] would use interceptor [io.seata.spring.annotation.GlobalTransactionalInterceptor]
+10:46:37:409  INFO 22112 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pay-service' URL not provided. Will try picking an instance via load-balancing.
+10:46:39:506  INFO 22112 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+10:46:40:857  WARN 22112 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 553dd011-0933-474a-bdb8-dcc673a3bc58
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:46:41:068  INFO 22112 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@27a717a7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1d2b49b2, org.springframework.security.web.context.SecurityContextPersistenceFilter@5d956649, org.springframework.security.web.header.HeaderWriterFilter@6f0ab520, org.springframework.security.web.csrf.CsrfFilter@627dfd9f, org.springframework.security.web.authentication.logout.LogoutFilter@270a113f, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7d2c9b65, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@796434a3, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@59ffb0af, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@295e9aef, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6dabad5c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1bfa398e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@d6d88b1, org.springframework.security.web.session.SessionManagementFilter@210e971e, org.springframework.security.web.access.ExceptionTranslationFilter@19305a7c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5fc82de5]
+10:46:42:789  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of cb89ddbb-6eb5-490d-bd94-417c524d7cee
+10:46:42:790  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] RpcClient init label, labels = {module=naming, source=sdk}
+10:46:42:790  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:46:42:790  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:46:42:790  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:46:42:792  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:46:42:925  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899602824_192.168.150.1_59694
+10:46:42:925  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:46:42:925  INFO 22112 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Notify connected event to listeners.
+10:46:42:926  INFO 22112 --- [main] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x0000000800411040
+10:46:42:957  INFO 22112 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8085 (http) with context path ''
+10:46:42:976  INFO 22112 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP trade-service 10.100.190.237:8085 register finished
+10:46:43:484  INFO 22112 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Receive server push request, request = NotifySubscriberRequest, requestId = 6
+10:46:43:487  INFO 22112 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [cb89ddbb-6eb5-490d-bd94-417c524d7cee] Ack server push request, request = NotifySubscriberRequest, requestId = 6
+10:46:44:262  INFO 22112 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+10:46:44:266  INFO 22112 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+10:46:44:282  INFO 22112 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+10:46:44:342  INFO 22112 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: queryOrderByIdUsingGET_1
+10:46:44:361  INFO 22112 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: createOrderUsingPOST_1
+10:46:44:365  INFO 22112 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: markOrderPaySuccessUsingPUT_1
+10:46:44:377  INFO 22112 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:47:05:394  INFO 22112 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection timed out: connect
+10:47:05:399  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:47:26:413 ERROR 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:61) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: java.net.ConnectException: Connection timed out: connect
+	at java.base/java.net.PlainSocketImpl.waitForConnect(Native Method) ~[na:na]
+	at java.base/java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:107) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:608) ~[na:na]
+	at com.rabbitmq.client.impl.SocketFrameHandlerFactory.create(SocketFrameHandlerFactory.java:60) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1223) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+
+10:47:26:416  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:47:31:584 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:47:32:311 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:47:41:585 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:47:42:312 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:47:47:430  INFO 22112 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:47:51:585 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:47:52:310 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:47:52:474  WARN 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+10:47:52:475  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3a5922ec: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:48:01:586 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:02:309 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:08:441  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:48:08:441  INFO 22112 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection timed out: connect
+10:48:11:586 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:12:310 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:21:584 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:22:311 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:29:457 ERROR 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:48:29:457  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:48:31:587 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:32:312 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:41:587 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:42:312 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:50:466  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:48:50:466 ERROR 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:61) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: java.net.ConnectException: Connection timed out: connect
+	at java.base/java.net.PlainSocketImpl.waitForConnect(Native Method) ~[na:na]
+	at java.base/java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:107) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:608) ~[na:na]
+	at com.rabbitmq.client.impl.SocketFrameHandlerFactory.create(SocketFrameHandlerFactory.java:60) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1223) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+
+10:48:51:585 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:48:52:310 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:01:585 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:02:311 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:08:444 ERROR 22112 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Consumer failed to start in 60000 milliseconds; does the task executor have enough threads to support the container concurrency?
+10:49:08:451  INFO 22112 --- [main] com.hmall.trade.TradeApplication         : Started TradeApplication in 164.116 seconds (JVM running for 165.193)
+10:49:08:456  INFO 22112 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service, group=DEFAULT_GROUP
+10:49:08:456  INFO 22112 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service-local.yaml, group=DEFAULT_GROUP
+10:49:08:457  INFO 22112 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service.yaml, group=DEFAULT_GROUP
+10:49:11:474  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:49:11:584 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:12:311 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:16:519  WARN 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+10:49:16:519  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@21c94354: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:49:21:587 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:22:312 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:31:584 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:32:310 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:32:481  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:49:37:521  WARN 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+10:49:37:521  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7f8586f9: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:49:41:588 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:42:312 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:51:586 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:52:312 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:49:53:490 ERROR 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:49:53:490  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:50:01:401  WARN 22112 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+10:50:01:401  WARN 22112 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+10:50:01:402  WARN 22112 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+10:50:01:402  WARN 22112 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+10:50:01:406  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+10:50:01:406  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-3] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+10:50:01:406  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+10:50:01:406  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-3] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+10:50:01:586 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:50:02:299  INFO 22112 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+10:50:02:304  INFO 22112 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+10:50:02:310 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:50:02:615  INFO 22112 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+10:50:02:615  INFO 22112 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@77a51e3e[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+10:50:02:615  INFO 22112 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778899602824_192.168.150.1_59694
+10:50:02:618  INFO 22112 --- [nacos-grpc-client-executor-53] c.a.n.c.remote.client.grpc.GrpcClient    : [1778899602824_192.168.150.1_59694]Ignore complete event,isRunning:false,isAbandon=false
+10:50:02:618  INFO 22112 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@3deda5e9[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 54]
+10:50:11:584 ERROR 22112 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:50:12:310 ERROR 22112 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:50:14:512 ERROR 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:50:14:512  INFO 22112 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:50:14:514  INFO 22112 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+10:50:14:541  INFO 22112 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+10:50:14:543  INFO 22112 --- [SpringContextShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+10:50:14:544  INFO 22112 --- [SpringContextShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+10:50:26:360  INFO 35148 --- [main] com.hmall.trade.TradeApplication         : The following 1 profile is active: "local"
+10:50:27:065  INFO 35148 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+10:50:27:067  INFO 35148 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+10:50:27:092  INFO 35148 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+10:50:27:315  INFO 35148 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=fb013207-c543-3eec-a97f-0d93b56b29c6
+10:50:27:370  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:370  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:371  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:396  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:400  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:401  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:401  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$599/0x000000080068a040] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:402  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:405  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:407  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:410  INFO 35148 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+10:50:27:454  INFO 35148 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+10:50:27:459  INFO 35148 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+10:50:27:499  INFO 35148 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+10:50:27:547  INFO 35148 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+10:50:27:727  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 381e5093-3135-43d2-b56b-401746097ce0
+10:50:27:727  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] RpcClient init label, labels = {module=naming, source=sdk}
+10:50:27:728  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:50:27:728  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:50:27:729  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:50:27:729  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:50:27:849  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899827756_192.168.150.1_64097
+10:50:27:849  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:50:27:849  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x000000080041b040
+10:50:27:849  INFO 35148 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Notify connected event to listeners.
+10:50:27:881 ERROR 35148 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:50:27:881  INFO 35148 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[trade-service] txServiceGroup[hmall]
+10:50:27:891  INFO 35148 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+10:50:27:891  INFO 35148 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+10:50:27:898  INFO 35148 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+10:50:27:898  INFO 35148 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[trade-service] txServiceGroup[hmall]
+10:50:27:898  INFO 35148 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+10:50:27:900  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:972  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:27:974  INFO 35148 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:50:28:183  INFO 35148 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8085 (http)
+10:50:28:192  INFO 35148 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+10:50:28:192  INFO 35148 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+10:50:28:334  INFO 35148 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+10:50:28:334  INFO 35148 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1960 ms
+10:50:28:469  INFO 35148 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Receive server push request, request = NotifySubscriberRequest, requestId = 20
+10:50:28:472  INFO 35148 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [381e5093-3135-43d2-b56b-401746097ce0] Ack server push request, request = NotifySubscriberRequest, requestId = 20
+10:50:28:513  INFO 35148 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+10:50:28:664  INFO 35148 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+10:50:28:871  INFO 35148 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+10:50:28:919 ERROR 35148 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:50:32:034  INFO 35148 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+10:50:32:183  INFO 35148 --- [main] i.s.s.a.GlobalTransactionScanner         : Bean[com.hmall.trade.service.impl.OrderServiceImpl$$EnhancerBySpringCGLIB$$3b4d8f67] with name [orderServiceImpl] would use interceptor [io.seata.spring.annotation.GlobalTransactionalInterceptor]
+10:50:32:201  INFO 35148 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pay-service' URL not provided. Will try picking an instance via load-balancing.
+10:50:33:767  INFO 35148 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+10:50:34:932  WARN 35148 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b7c294f8-77b3-4e45-b8f3-d238c468404d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:50:35:044  INFO 35148 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6ca6cc1c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@75c8855e, org.springframework.security.web.context.SecurityContextPersistenceFilter@4ab1ff80, org.springframework.security.web.header.HeaderWriterFilter@367a245e, org.springframework.security.web.csrf.CsrfFilter@1c8e4810, org.springframework.security.web.authentication.logout.LogoutFilter@7fe75649, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@48a2fb11, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@1bfa398e, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@4d5aeea7, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@62065d12, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@648639f1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@210e971e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3453cf27, org.springframework.security.web.session.SessionManagementFilter@19305a7c, org.springframework.security.web.access.ExceptionTranslationFilter@1988e095, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@4c1f4817]
+10:50:36:149  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 8e0654e3-9992-4b52-b2a6-bb3cd743dbe1
+10:50:36:149  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] RpcClient init label, labels = {module=naming, source=sdk}
+10:50:36:149  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:50:36:150  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:50:36:151  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:50:36:151  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:50:36:275  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899836181_192.168.150.1_55763
+10:50:36:275  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:50:36:275  INFO 35148 --- [main] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x000000080041b040
+10:50:36:275  INFO 35148 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Notify connected event to listeners.
+10:50:36:299  INFO 35148 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8085 (http) with context path ''
+10:50:36:311  INFO 35148 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP trade-service 10.100.190.237:8085 register finished
+10:50:36:811  INFO 35148 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Receive server push request, request = NotifySubscriberRequest, requestId = 27
+10:50:36:813  INFO 35148 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [8e0654e3-9992-4b52-b2a6-bb3cd743dbe1] Ack server push request, request = NotifySubscriberRequest, requestId = 27
+10:50:37:252  INFO 35148 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+10:50:37:256  INFO 35148 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+10:50:37:273  INFO 35148 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+10:50:37:325  INFO 35148 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: queryOrderByIdUsingGET_1
+10:50:37:339  INFO 35148 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: createOrderUsingPOST_1
+10:50:37:342  INFO 35148 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: markOrderPaySuccessUsingPUT_1
+10:50:37:351  INFO 35148 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:50:58:361  INFO 35148 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection timed out: connect
+10:50:58:367  INFO 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:51:16:428  INFO 35148 --- [http-nio-8085-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+10:51:16:428  INFO 35148 --- [http-nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+10:51:16:429  INFO 35148 --- [http-nio-8085-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+10:51:16:871  WARN 35148 --- [http-nio-8085-exec-1] o.a.c.util.SessionIdGeneratorBase        : Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [419] milliseconds.
+10:51:19:380 ERROR 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:61) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: java.net.ConnectException: Connection timed out: connect
+	at java.base/java.net.PlainSocketImpl.waitForConnect(Native Method) ~[na:na]
+	at java.base/java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:107) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:608) ~[na:na]
+	at com.rabbitmq.client.impl.SocketFrameHandlerFactory.create(SocketFrameHandlerFactory.java:60) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1223) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+
+10:51:19:382  INFO 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:51:27:546 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:27:899 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:37:547 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:37:898 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:40:392  INFO 35148 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:51:45:432  WARN 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+10:51:45:434  INFO 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3979ff82: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:51:47:544 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:47:900 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:57:545 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:51:57:899 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:01:402  INFO 35148 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection timed out: connect
+10:52:01:402  INFO 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:52:07:546 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:07:897 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:17:544 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:17:898 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:22:421 ERROR 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:52:22:421  INFO 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:52:27:545 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:27:899 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:37:543 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:37:898 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:43:430  INFO 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:52:43:430 ERROR 35148 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:61) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: java.net.ConnectException: Connection timed out: connect
+	at java.base/java.net.PlainSocketImpl.waitForConnect(Native Method) ~[na:na]
+	at java.base/java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:107) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:608) ~[na:na]
+	at com.rabbitmq.client.impl.SocketFrameHandlerFactory.create(SocketFrameHandlerFactory.java:60) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1223) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+
+10:52:46:343  WARN 35148 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+10:52:46:343  WARN 35148 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+10:52:46:344  WARN 35148 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+10:52:46:344  WARN 35148 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+10:52:47:544 ERROR 35148 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:47:897 ERROR 35148 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+10:52:57:686  INFO 18716 --- [main] com.hmall.trade.TradeApplication         : The following 1 profile is active: "local"
+10:52:58:676  INFO 18716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+10:52:58:680  INFO 18716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+10:52:58:711  INFO 18716 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+10:52:59:009  INFO 18716 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=fb013207-c543-3eec-a97f-0d93b56b29c6
+10:52:59:088  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:089  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:089  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:119  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:122  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:123  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:123  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$599/0x000000080068a440] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:124  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:128  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:130  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:52:59:133  INFO 18716 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+10:52:59:189  INFO 18716 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+10:52:59:193  INFO 18716 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+10:52:59:245  INFO 18716 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+10:52:59:324  INFO 18716 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+10:52:59:591  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 3357d953-c4ca-4153-8677-e45b3d6b4828
+10:52:59:591  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] RpcClient init label, labels = {module=naming, source=sdk}
+10:52:59:593  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:52:59:593  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:52:59:593  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:52:59:594  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:52:59:727  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899979629_192.168.150.1_52098
+10:52:59:727  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:52:59:727  INFO 18716 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Notify connected event to listeners.
+10:52:59:727  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x0000000800411040
+10:52:59:771  INFO 18716 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.150.101:8099
+10:53:00:308  INFO 18716 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Receive server push request, request = NotifySubscriberRequest, requestId = 36
+10:53:00:311  INFO 18716 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [3357d953-c4ca-4153-8677-e45b3d6b4828] Ack server push request, request = NotifySubscriberRequest, requestId = 36
+10:53:00:337  INFO 18716 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.150.101:8099,msg:< RegisterTMRequest{applicationId='trade-service', transactionServiceGroup='hmall'} >
+10:53:01:197  INFO 18716 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xed8b082b, L:/192.168.150.1:52102 - R:/192.168.150.101:8099]
+10:53:01:201  INFO 18716 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 254 ms, version:1.5.2,role:TMROLE,channel:[id: 0xed8b082b, L:/192.168.150.1:52102 - R:/192.168.150.101:8099]
+10:53:01:202  INFO 18716 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[trade-service] txServiceGroup[hmall]
+10:53:01:210  INFO 18716 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+10:53:01:210  INFO 18716 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+10:53:01:218  INFO 18716 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+10:53:01:218  INFO 18716 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[trade-service] txServiceGroup[hmall]
+10:53:01:219  INFO 18716 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+10:53:01:221  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:53:01:303  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:53:01:306  INFO 18716 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+10:53:01:622  INFO 18716 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8085 (http)
+10:53:01:636  INFO 18716 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+10:53:01:636  INFO 18716 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+10:53:01:858  INFO 18716 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+10:53:01:858  INFO 18716 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4151 ms
+10:53:02:064  INFO 18716 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+10:53:02:236  INFO 18716 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+10:53:02:571  INFO 18716 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+10:53:02:628  INFO 18716 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.150.101:8099
+10:53:02:628  INFO 18716 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://localhost:3306/hm-trade
+10:53:02:629  INFO 18716 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.150.101:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://localhost:3306/hm-trade', applicationId='trade-service', transactionServiceGroup='hmall'} >
+10:53:02:647  INFO 18716 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xbee45e77, L:/192.168.150.1:52108 - R:/192.168.150.101:8099]
+10:53:02:647  INFO 18716 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 15 ms, version:1.5.2,role:RMROLE,channel:[id: 0xbee45e77, L:/192.168.150.1:52108 - R:/192.168.150.101:8099]
+10:53:04:650  INFO 18716 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+10:53:04:828  INFO 18716 --- [main] i.s.s.a.GlobalTransactionScanner         : Bean[com.hmall.trade.service.impl.OrderServiceImpl$$EnhancerBySpringCGLIB$$c9a4740b] with name [orderServiceImpl] would use interceptor [io.seata.spring.annotation.GlobalTransactionalInterceptor]
+10:53:04:850  INFO 18716 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pay-service' URL not provided. Will try picking an instance via load-balancing.
+10:53:06:277  INFO 18716 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+10:53:06:730  WARN 18716 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6f046b7c-00da-4c78-a824-f4187cd5a588
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:53:06:838  INFO 18716 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3f8961fc, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@48306567, org.springframework.security.web.context.SecurityContextPersistenceFilter@7a5b561b, org.springframework.security.web.header.HeaderWriterFilter@4ac64dc2, org.springframework.security.web.csrf.CsrfFilter@6d86d1ad, org.springframework.security.web.authentication.logout.LogoutFilter@4c3c1963, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7d569c10, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@135ec43a, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@5d5b07e9, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@35cf7e98, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1435feb6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@34fe89a5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@cc81cb3, org.springframework.security.web.session.SessionManagementFilter@adc06b2, org.springframework.security.web.access.ExceptionTranslationFilter@345effd7, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@36e6e59f]
+10:53:07:822  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 9791cab6-316e-45b3-97d9-c94a71f62348
+10:53:07:823  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] RpcClient init label, labels = {module=naming, source=sdk}
+10:53:07:823  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:53:07:823  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:53:07:824  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:53:07:824  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:53:07:954  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899987861_192.168.150.1_52122
+10:53:07:954  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:53:07:954  INFO 18716 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Notify connected event to listeners.
+10:53:07:954  INFO 18716 --- [main] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x0000000800411040
+10:53:07:977  INFO 18716 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8085 (http) with context path ''
+10:53:07:992  INFO 18716 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP trade-service 10.100.190.237:8085 register finished
+10:53:08:553  INFO 18716 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Receive server push request, request = NotifySubscriberRequest, requestId = 38
+10:53:08:556  INFO 18716 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [9791cab6-316e-45b3-97d9-c94a71f62348] Ack server push request, request = NotifySubscriberRequest, requestId = 38
+10:53:08:821  INFO 18716 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+10:53:08:824  INFO 18716 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+10:53:08:847  INFO 18716 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+10:53:08:921  INFO 18716 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: queryOrderByIdUsingGET_1
+10:53:08:938  INFO 18716 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: createOrderUsingPOST_1
+10:53:08:942  INFO 18716 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: markOrderPaySuccessUsingPUT_1
+10:53:08:952  INFO 18716 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:53:29:964  INFO 18716 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection timed out: connect
+10:53:29:969  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:53:50:982 ERROR 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:61) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: java.net.ConnectException: Connection timed out: connect
+	at java.base/java.net.PlainSocketImpl.waitForConnect(Native Method) ~[na:na]
+	at java.base/java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:107) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:608) ~[na:na]
+	at com.rabbitmq.client.impl.SocketFrameHandlerFactory.create(SocketFrameHandlerFactory.java:60) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1223) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+
+10:53:50:984  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:54:12:004  INFO 18716 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:54:17:045  WARN 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection timed out: connect
+10:54:17:047  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7f6b3f4c: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:54:33:023  INFO 18716 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection timed out: connect
+10:54:33:023  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:54:54:030 ERROR 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:54:54:030  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:54:59:040  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:54:59:040 ERROR 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection refused: connect
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:61) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: java.net.ConnectException: Connection refused: connect
+	at java.base/java.net.PlainSocketImpl.waitForConnect(Native Method) ~[na:na]
+	at java.base/java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:107) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:412) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:255) ~[na:na]
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:237) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:392) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:608) ~[na:na]
+	at com.rabbitmq.client.impl.SocketFrameHandlerFactory.create(SocketFrameHandlerFactory.java:60) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1223) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+
+10:55:01:054  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:55:03:124  INFO 18716 --- [main] com.hmall.trade.TradeApplication         : Started TradeApplication in 130.556 seconds (JVM running for 131.672)
+10:55:03:137  INFO 18716 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service, group=DEFAULT_GROUP
+10:55:03:139  INFO 18716 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service-local.yaml, group=DEFAULT_GROUP
+10:55:03:139  INFO 18716 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=trade-service.yaml, group=DEFAULT_GROUP
+10:55:06:122  WARN 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection refused: connect
+10:55:06:122  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@261725aa: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:55:06:123  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:55:08:121  WARN 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Consumer raised exception, processing can restart if the connection factory supports it. Exception summary: org.springframework.amqp.AmqpConnectException: java.net.ConnectException: Connection refused: connect
+10:55:08:121  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3831fb48: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+10:55:08:138 ERROR 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:55:08:138  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:55:10:143  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:55:10:143 ERROR 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+10:55:12:158  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.150.101:5672]
+10:55:15:022  WARN 18716 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+10:55:15:022  WARN 18716 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+10:55:15:022  WARN 18716 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+10:55:15:023  WARN 18716 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+10:55:15:026  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+10:55:15:026  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-3] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+10:55:15:026  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+10:55:15:026  INFO 18716 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-3] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+10:55:15:355  INFO 18716 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+10:55:15:362  INFO 18716 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+10:55:15:666  INFO 18716 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+10:55:15:666  INFO 18716 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@282231e7[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+10:55:15:666  INFO 18716 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778899987861_192.168.150.1_52122
+10:55:15:668  INFO 18716 --- [nacos-grpc-client-executor-36] c.a.n.c.remote.client.grpc.GrpcClient    : [1778899987861_192.168.150.1_52122]Ignore complete event,isRunning:false,isAbandon=false
+10:55:15:670  INFO 18716 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@3614126e[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 37]
+10:55:15:673  INFO 18716 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+10:55:15:699  INFO 18716 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+10:55:15:700  INFO 18716 --- [SpringContextShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+10:55:15:700  INFO 18716 --- [SpringContextShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+10:55:15:704  INFO 18716 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xed8b082b, L:/192.168.150.1:52102 ! R:/192.168.150.101:8099]
+10:55:15:704  INFO 18716 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xed8b082b, L:/192.168.150.1:52102 ! R:/192.168.150.101:8099]
+10:55:15:704  INFO 18716 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xed8b082b, L:/192.168.150.1:52102 ! R:/192.168.150.101:8099]
+10:55:15:707  INFO 18716 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xed8b082b, L:/192.168.150.1:52102 ! R:/192.168.150.101:8099]
+10:55:15:707  INFO 18716 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xed8b082b, L:/192.168.150.1:52102 ! R:/192.168.150.101:8099]) will closed
+10:55:15:707  INFO 18716 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xed8b082b, L:/192.168.150.1:52102 ! R:/192.168.150.101:8099]) will closed
+10:55:15:707  INFO 18716 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xbee45e77, L:/192.168.150.1:52108 ! R:/192.168.150.101:8099]
+10:55:15:707  INFO 18716 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xbee45e77, L:/192.168.150.1:52108 ! R:/192.168.150.101:8099]
+10:55:15:707  INFO 18716 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xbee45e77, L:/192.168.150.1:52108 ! R:/192.168.150.101:8099]
+10:55:15:708  INFO 18716 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xbee45e77, L:/192.168.150.1:52108 ! R:/192.168.150.101:8099]
+10:55:15:708  INFO 18716 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xbee45e77, L:/192.168.150.1:52108 ! R:/192.168.150.101:8099]) will closed
+10:55:15:708  INFO 18716 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xbee45e77, L:/192.168.150.1:52108 ! R:/192.168.150.101:8099]) will closed

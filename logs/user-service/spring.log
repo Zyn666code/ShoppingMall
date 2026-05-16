@@ -1,0 +1,60 @@
+10:46:27:806  INFO 18060 --- [main] com.hmall.user.UserApplication           : Starting UserApplication using Java 11.0.15 on LAPTOP-34ORGF22 with PID 18060 (D:\code\hmall\user-service\target\classes started by HP in D:\code\hmall)
+10:46:27:812 DEBUG 18060 --- [main] com.hmall.user.UserApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+10:46:27:812  INFO 18060 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+10:46:28:650  INFO 18060 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+10:46:28:653  INFO 18060 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+10:46:28:682  INFO 18060 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+10:46:28:963  INFO 18060 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=090817fb-894c-39ea-b454-598a6fec6361
+10:46:29:303  INFO 18060 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+10:46:29:310  INFO 18060 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+10:46:29:311  INFO 18060 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+10:46:29:444  INFO 18060 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+10:46:29:444  INFO 18060 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1591 ms
+10:46:33:932  WARN 18060 --- [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 2eb4a56b-2988-4d47-bd9d-4f31f6f0bc2f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:46:34:049  INFO 18060 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@df6f19b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6d842877, org.springframework.security.web.context.SecurityContextPersistenceFilter@146833a2, org.springframework.security.web.header.HeaderWriterFilter@35ff072c, org.springframework.security.web.authentication.logout.LogoutFilter@2aa811f9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@424a152f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@408d945b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@614cbec4, org.springframework.security.web.session.SessionManagementFilter@4df13dd0, org.springframework.security.web.access.ExceptionTranslationFilter@38b54694, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@65ff4b8c]
+10:46:35:629  INFO 18060 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+10:46:37:808  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of a27cb3e2-8490-41a0-9a2b-ff0c2ff28862
+10:46:37:852  INFO 18060 --- [main] org.reflections.Reflections              : Reflections took 22 ms to scan 1 urls, producing 3 keys and 6 values 
+10:46:37:882  INFO 18060 --- [main] org.reflections.Reflections              : Reflections took 12 ms to scan 1 urls, producing 4 keys and 9 values 
+10:46:37:891  INFO 18060 --- [main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 3 keys and 10 values 
+10:46:37:894  WARN 18060 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+10:46:37:903  INFO 18060 --- [main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 1 keys and 5 values 
+10:46:37:912  INFO 18060 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 1 keys and 7 values 
+10:46:37:921  INFO 18060 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 2 keys and 8 values 
+10:46:37:924  WARN 18060 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+10:46:37:926  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] RpcClient init label, labels = {module=naming, source=sdk}
+10:46:37:928  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+10:46:37:929  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+10:46:37:929  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+10:46:37:931  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Try to connect to server on start up, server: {serverIp = '192.168.150.101', server main port = 8848}
+10:46:41:987  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Success to connect to server [192.168.150.101:8848] on start up, connectionId = 1778899601779_192.168.150.1_59600
+10:46:41:987  INFO 18060 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Notify connected event to listeners.
+10:46:41:988  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+10:46:41:989  INFO 18060 --- [main] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$1227/0x00000008008eec40
+10:46:42:037  INFO 18060 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+10:46:42:047  INFO 18060 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 10.100.190.237:8084 register finished
+10:46:42:587  INFO 18060 --- [nacos-grpc-client-executor-10] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Receive server push request, request = NotifySubscriberRequest, requestId = 5
+10:46:42:593  INFO 18060 --- [nacos-grpc-client-executor-10] com.alibaba.nacos.common.remote.client   : [a27cb3e2-8490-41a0-9a2b-ff0c2ff28862] Ack server push request, request = NotifySubscriberRequest, requestId = 5
+10:46:43:650  INFO 18060 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+10:46:43:655  INFO 18060 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+10:46:43:682  INFO 18060 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+10:46:43:747  INFO 18060 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: findAddressByIdUsingGET_1
+10:46:43:757  INFO 18060 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: findMyAddressesUsingGET_1
+10:46:43:773  INFO 18060 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: loginUsingPOST_1
+10:46:43:776  INFO 18060 --- [main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: deductMoneyUsingPUT_1
+10:46:43:791  INFO 18060 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 17.226 seconds (JVM running for 18.473)
+10:50:01:399  WARN 18060 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+10:50:01:399  WARN 18060 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+10:50:01:399  WARN 18060 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+10:50:01:400  WARN 18060 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+10:50:02:304  INFO 18060 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+10:50:02:310  INFO 18060 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+10:50:02:623  INFO 18060 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+10:50:02:623  INFO 18060 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@d6b427e[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+10:50:02:623  INFO 18060 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778899601779_192.168.150.1_59600
+10:50:02:628  INFO 18060 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1ec46e24[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 58]
